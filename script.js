@@ -1,3 +1,8 @@
+// Remove dated announcements once their event is over.
+document.querySelectorAll('[data-until]').forEach((item) => {
+  if (Date.now() >= Date.parse(item.dataset.until)) item.remove();
+});
+
 const revealItems = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach((entry) => {
