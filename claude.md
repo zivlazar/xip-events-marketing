@@ -1,15 +1,15 @@
 # XIP Events project decisions
 
-Last updated: 3 September 2026
+Last updated: 29 December 2026
 
 ## Product positioning
 
 - The product is called **XIP Events**.
 - XIP Events is a tool and a solution, not an events agency.
-- The core description is: an affordable digital operating layer for festivals.
-- The product combines an internal live messaging board, a private festival social network, visitor coordination tools, and footfall/engagement insight.
+- The core description is: one place to run your festival.
+- The product combines an internal live messaging board, a private festival social network, visitor coordination tools, and AI help for visitors. Do not claim footfall or visitor movement: XIP Events does not measure either.
 - The initial audience is independent and cost-conscious festivals that cannot afford complex enterprise systems.
-- The product should be presented as affordable by design and scalable by architecture.
+- Present the product as priced for independent festivals, with room to grow. Write in plain, relatable British English, with no slogans that sound American (owner, 29 December 2026).
 - Avoid generic agency language, exaggerated claims, and slogans such as “Good enough isn’t our thing.” Keep copy factual and product-led.
 
 ## Website narrative
@@ -24,7 +24,11 @@ The hero title is:
 
 > Who is this band? Where are my friends?
 
-The visible solution feature cards cover live messaging, private social networking, visitor coordination, footfall and engagement, underused locations, time-based venue promotions, ad-hoc or invite-only events, and brand-awareness promotions.
+The visible solution feature cards cover live messaging, private social networking, visitor coordination, AI help, underused locations, time-based venue promotions, ad-hoc or invite-only events, and brand-awareness promotions.
+
+## Packages page
+
+- `packages.html` compares Basic, Standard and Advanced. Do not publish prices on the website (owner, 29 December 2026).
 
 ## Brand system
 
