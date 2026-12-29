@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Packages | XIP Events</title>
+    <meta name="description" content="Compare the three XIP Events packages for festivals: Basic, Standard and Advanced. Visitors have nothing to download." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F8F3E7" />
+    <link rel="canonical" href="https://xipevents.com/packages.html" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="XIP Events" />
+    <meta property="og:title" content="XIP Events packages" />
+    <meta property="og:description" content="Basic, Standard and Advanced. Compare what each package includes." />
+    <meta property="og:url" content="https://xipevents.com/packages.html" />
+    <meta property="og:image" content="https://xipevents.com/assets/hero-festival-scan.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ink:#151515; --paper:#f8f3e7; --acid:#d9f238; --cyan:#31d4d0; --pink:#f05a9d; --orange:#ff8a36; --blue:#4a78f5; --red:#d94343; --muted:#5f5e58; --line:rgba(21,21,21,.18); --pad:clamp(24px,6vw,96px); color-scheme:light; }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 'Manrope',Arial,sans-serif; }
+      a { color:inherit; }
+      a:focus-visible, summary:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+      h1,h2,h3 { font-family:'Bricolage Grotesque',Arial,sans-serif; font-weight:700; margin:0; }
+      h1 { font-size:clamp(52px,9vw,124px); line-height:.9; letter-spacing:-.075em; }
+      h2 { font-size:clamp(42px,6.4vw,88px); line-height:.94; letter-spacing:-.07em; }
+      p { margin:0; }
+      ul { margin:0; padding:0; list-style:none; }
+      section { padding:clamp(64px,9vw,130px) var(--pad); }
+      .wrap { max-width:1360px; margin:0 auto; }
+      .sr-only { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+      .button { display:inline-flex; align-items:center; min-height:48px; padding:12px 20px; background:var(--ink); color:var(--paper); font-size:15px; font-weight:700; text-decoration:none; transition:background .2s ease; }
+      .button:hover { background:var(--blue); }
+
+      .site-header { min-height:76px; padding:0 var(--pad); display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--line); }
+      .brand { display:inline-flex; align-items:center; gap:13px; font-family:'Bricolage Grotesque',Arial,sans-serif; font-weight:700; text-decoration:none; }
+      .brand b { font-size:30px; line-height:1; letter-spacing:-.12em; }
+      .brand span { font:500 11px 'DM Mono',monospace; letter-spacing:.18em; border-left:1px solid; padding-left:13px; }
+      .site-header .button { background:var(--acid); color:var(--ink); }
+
+      .hero { padding-bottom:clamp(40px,5vw,70px); }
+      .hero p { max-width:560px; margin-top:32px; font-size:clamp(17px,1.5vw,20px); }
+
+      .hero .points { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:34px 15px; margin-top:clamp(40px,5vw,72px); }
+      .points li { border-top:2px solid var(--ink); padding-top:14px; font-size:15px; line-height:1.5; }
+      .points b { display:block; margin-bottom:6px; font:700 clamp(21px,1.9vw,27px)/1.15 'Bricolage Grotesque',Arial,sans-serif; letter-spacing:-.04em; }
+
+      .tiers { padding-top:0; }
+      .tier-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; }
+      .tier { display:flex; flex-direction:column; padding:clamp(24px,2.4vw,36px); border:1px solid var(--ink); }
+      .tier h2 { font-size:clamp(42px,4.2vw,60px); letter-spacing:-.065em; }
+      .tier .fit { margin-top:16px; min-height:5em; }
+      .tier h3 { margin:26px 0 10px; font-size:18px; letter-spacing:-.02em; }
+      .tier li { padding:10px 0; border-top:1px solid color-mix(in srgb,currentColor 28%,transparent); font-size:15px; line-height:1.45; }
+      .tier .button { margin-top:28px; align-self:flex-start; }
+      .tier ul { flex:1; }
+      .basic { background:#fff; }
+      .standard { background:var(--acid); }
+      .advanced { background:var(--ink); color:var(--paper); }
+      .advanced .button { background:var(--acid); color:var(--ink); }
+      .small { font-size:14px; }
+
+      .founding { background:var(--orange); }
+      .founding .wrap, .pilot .wrap, .faq .wrap { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(32px,7vw,110px); align-items:start; }
+      .founding p + p { margin-top:16px; }
+      .founding .button { margin-top:26px; }
+
+      .compare h2 { margin-bottom:40px; }
+      table { width:100%; border-collapse:collapse; }
+      th,td { padding:14px 10px; border-bottom:1px solid var(--line); text-align:center; font-size:15px; font-weight:400; line-height:1.4; }
+      tbody th { text-align:left; padding-left:0; }
+      thead th { font:700 clamp(15px,1.6vw,22px)/1.2 'Bricolage Grotesque',Arial,sans-serif; border-bottom:2px solid var(--ink); }
+      thead th:first-child { text-align:left; padding-left:0; width:46%; }
+      .group th { padding-top:34px; font:700 20px/1.2 'Bricolage Grotesque',Arial,sans-serif; letter-spacing:-.03em; }
+      .yes { display:inline-block; width:15px; height:15px; border-radius:50%; background:var(--ink); vertical-align:middle; }
+      .no { display:inline-block; width:14px; height:1px; background:#8a887f; vertical-align:middle; }
+      .compare .small { margin-top:20px; color:var(--muted); }
+
+      .pilot { background:var(--ink); color:var(--paper); }
+      .pilot h2 { color:var(--cyan); }
+      .pilot p { color:#d8d5ca; }
+      .pilot p + p { margin-top:16px; }
+      .pilot .status { display:inline-block; margin-bottom:20px; padding:5px 12px; background:var(--pink); color:var(--ink); font-size:14px; font-weight:700; }
+      .facts { grid-column:1 / -1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:15px; }
+      .facts li { border-top:1px solid rgba(248,243,231,.4); padding-top:14px; color:#d8d5ca; font-size:15px; }
+      .facts b { display:block; color:var(--acid); font:700 clamp(48px,6vw,86px)/1 'Bricolage Grotesque',Arial,sans-serif; letter-spacing:-.07em; margin-bottom:8px; }
+
+      details { border-bottom:1px solid var(--line); }
+      details:first-child { border-top:1px solid var(--line); }
+      summary { padding:20px 0; cursor:pointer; font:700 clamp(19px,1.8vw,25px)/1.25 'Bricolage Grotesque',Arial,sans-serif; letter-spacing:-.035em; }
+      details p { max-width:640px; padding-bottom:22px; }
+
+      .close { background:var(--blue); color:#fff; }
+      .close .button { margin-top:32px; }
+      .close .button:hover { background:var(--acid); color:var(--ink); }
+      footer { padding:36px var(--pad); background:var(--ink); color:#c9c7bd; font-size:14px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 30px; }
+
+      @media (max-width:900px) {
+        .tier-grid { grid-template-columns:minmax(0,1fr); }
+        .tier .fit { min-height:0; }
+        .founding .wrap, .pilot .wrap, .faq .wrap { grid-template-columns:minmax(0,1fr); }
+        .hero .points { grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 15px; }
+        .facts { grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 15px; }
+      }
+      @media (max-width:600px) {
+        .brand span { display:none; }
+        th,td { padding:12px 4px; font-size:13px; }
+        thead th { font-size:13px; }
+        thead th:first-child { width:40%; }
+        .group th { font-size:18px; }
+      }
+      @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="https://xipevents.com/" aria-label="XIP Events home"><b>XIP</b><span>EVENTS</span></a>
+      <a class="button" href="https://xipevents.com/#contact">Book a demo</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <h1>Which package suits your event?</h1>
+          <p>The schedule is in one place, the map is in another, and changes go round on WhatsApp. XIP Events puts it all together, and your visitors follow it on their phones under your event’s own name.</p>
+          <ul class="points">
+            <li><b>Event setup</b>Your map, schedule and artist applications, all in one place.</li>
+            <li><b>No app, no registration</b>Visitors scan a QR code or open a link. There’s nothing to download.</li>
+            <li><b>Phone and computer</b>The same schedule and map on both. Change it once and you’re done.</li>
+            <li><b>Live schedule updates</b>If a band runs late or moves venue, visitors see it on their phones.</li>
+            <li><b>Flash events</b>Something on at short notice? Tell visitors and see how many plan to come.</li>
+            <li><b>Ask AI support</b>Visitors ask what’s on or where to go, and get an answer from your event information.</li>
+            <li><b>Visitor insights</b>See what people scanned, saved and told you, without tracking anyone.</li>
+            <li><b>Adverts</b>Promote your own events and venues, and show sponsors how their adverts did.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="tiers" aria-label="Packages">
+        <div class="wrap tier-grid">
+          <article class="tier basic">
+            <h2>Basic</h2>
+            <p class="fit">You want a clear programme and map on everyone’s phone, and your own team will run it.</p>
+            <h3>What you get</h3>
+            <ul>
+              <li>Schedule and map of events, activities, performers, venues and facilities</li>
+              <li>Favourites for artists, events and venues</li>
+              <li>Friends groups and chat</li>
+              <li>Donation buttons</li>
+              <li>Your own organiser login, to manage the schedule and map</li>
+              <li>QR poster and banner, ready to print</li>
+            </ul>
+            <a class="button" href="https://xipevents.com/#contact">Ask about Basic</a>
+          </article>
+
+          <article class="tier standard">
+            <h2>Standard</h2>
+            <p class="fit">You take artist applications and bookings, and plans tend to change on the day.</p>
+            <h3>Everything in Basic, plus</h3>
+            <ul>
+              <li>Artist applications, reviewed and approved in one place</li>
+              <li>Activity booking, so visitors can save a place</li>
+              <li>Live schedule updates for venues and events</li>
+              <li>Rebranding, poster and banner studios, so it looks like your event</li>
+              <li>Ask AI support for visitors, answering from your event information</li>
+              <li>Flash events and survey questions</li>
+              <li>Adverts for your own events and venues, shown in rotation</li>
+              <li>One 2-hour help session</li>
+            </ul>
+            <a class="button" href="https://xipevents.com/#contact">Ask about Standard</a>
+          </article>
+
+          <article class="tier advanced">
+            <h2>Advanced</h2>
+            <p class="fit">You have sponsors to report back to, and you’d like a hand with the setup and on the day.</p>
+            <h3>Everything in Standard, plus</h3>
+            <ul>
+              <li>Sponsor adverts with advert analytics</li>
+              <li>Full event report</li>
+              <li>Help setting up the whole event, over three 2-hour sessions</li>
+              <li>A named person to ring or message during event hours</li>
+              <li>Live dashboard with system capacity controls</li>
+            </ul>
+            <a class="button" href="https://xipevents.com/#contact">Ask about Advanced</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="founding">
+        <div class="wrap">
+          <h2>Be one of our first ten events.</h2>
+          <div>
+            <p>We’re looking for ten events to work with in summer 2027. If yours is one of them, you’ll pay less than the usual price, whichever package you choose.</p>
+            <p>In return, we’d like to write about how it went, using your event’s name, and we’d ask you to introduce us to two other organisers.</p>
+            <a class="button" href="https://xipevents.com/#contact">Ask about a place</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="compare">
+        <div class="wrap">
+          <h2>What’s in each package</h2>
+          <table>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Basic</th><th scope="col">Standard</th><th scope="col">Advanced</th></tr></thead>
+            <tbody>
+<tr class="group"><th colspan="4" scope="colgroup">Visitor guide</th></tr>
+<tr><th scope="row">Schedule and event map</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Events, activities, performers and venues</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Facilities on the map</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Favourites for artists, events and venues</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Friends groups</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Chat</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Donation buttons</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Activity booking</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Ask AI support for visitors</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Flash events</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Survey questions</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">Running your event</th></tr>
+<tr><th scope="row">Organiser login, to manage the schedule and map</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">QR poster and banner, ready to print</th><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Artist applications</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Live schedule updates for venues and events</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Rebranding studio</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Poster and banner studio</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Live dashboard with system capacity controls</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">Adverts and evidence</th></tr>
+<tr><th scope="row">Adverts for your events and venues</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Adverts for outside sponsors</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Advert analytics: shown, seen and tapped</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+<tr><th scope="row">Full event report</th><td>Optional extra</td><td>Optional extra</td><td>Included</td></tr>
+<tr class="group"><th colspan="4" scope="colgroup">Support</th></tr>
+<tr><th scope="row">Help sessions, 2 hours each</th><td>Optional extra</td><td>1 included</td><td>3 included</td></tr>
+<tr><th scope="row">Named person to ring or message during event hours</th><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="no" aria-hidden="true"></span><span class="sr-only">Not included</span></td><td><span class="yes" aria-hidden="true"></span><span class="sr-only">Included</span></td></tr>
+            </tbody>
+          </table>
+          <p class="small">You can add extra 2-hour help sessions to any package, and the full event report to Basic or Standard. <a href="https://xipevents.com/#contact">Ask us for a quote.</a></p>
+        </div>
+      </section>
+
+      <section class="pilot">
+        <div class="wrap">
+          <div>
+            <p class="status">Live pilot, February 2027</p>
+            <h2>Hastings Fat Tuesday</h2>
+          </div>
+          <div>
+            <p>Hastings Fat Tuesday is a music festival spread across the pubs, bars and streets of Hastings. Its 2027 edition, from 5 to 9 February, is the first to run on XIP Events.</p>
+            <p>On Unplugged Saturday, acts play short sets at 30 venues in one afternoon. The programme, venue map, artist applications and QR codes are all set up in XIP Events. We’ll share the visitor results once it’s over.</p>
+          </div>
+          <ul class="facts">
+            <li><b>372</b>artist sets in the schedule</li>
+            <li><b>84</b>acts in the schedule</li>
+            <li><b>30</b>venues in one afternoon</li>
+            <li><b>315</b>artist applications held in one place</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="faq">
+        <div class="wrap">
+          <h2>Questions you might have</h2>
+          <div>
+            <details open><summary>Do visitors need an app or an account?</summary><p>No. They scan a QR code or open a link, and it opens on their phone like any other web page. They only need to give an email address if they want their favourites on another device, or news about artists they like.</p></details>
+            <details><summary>Does it work with a poor signal?</summary><p>Once a visitor has opened the guide, the schedule and map are saved on their phone and open without a signal. Chat, bookings and live changes need a connection.</p></details>
+            <details><summary>Do you track where visitors go?</summary><p>No. XIP Events counts actions such as QR scans, favourites and survey answers. It doesn’t follow phones around the site. Visitors in a friends group share the last place they scanned, and can turn that off.</p></details>
+            <details><summary>Should we build our own app instead?</summary><p>It’s worth it if you need something nobody sells, or you want to own the app yourself. Just remember you’ll be paying to build it, to keep it working every year and to have someone on hand on the day. XIP Events is already built, and you pay for one event at a time.</p></details>
+            <details><summary>How do adverts work?</summary><p>Adverts appear inside the visitor guide and take turns, so each one gets a fair share of views. Standard covers your own events and venues. Advanced adds outside sponsors, and shows how often each advert was shown, seen and tapped. Visitors can switch adverts off, and their answers never decide which adverts they see.</p></details>
+            <details><summary>What is in the full event report?</summary><p>Counts of QR scans by location and hour, favourites, survey answers, adverts shown and programme changes, with suggested actions for next year. Counts below five are hidden to protect visitors. It is an optional extra with Basic or Standard and is included in Advanced.</p></details>
+            <details><summary>Does XIP Events sell tickets or take payments?</summary><p>No. Visitors can reserve a place on an activity, and pay at the activity if there is a charge. For tickets, shops and donations, the guide links to your existing pages.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="close">
+        <div class="wrap">
+          <h2>Tell us about your event.</h2>
+          <a class="button" href="https://xipevents.com/#contact">Book a demo</a>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© 2026 XIP Events, a trading name of Ziv Lazar Ltd</span><a href="https://xipevents.com/">xipevents.com</a></footer>
+  </body>
+</html>
