@@ -241,21 +241,21 @@
         </div>
       </section>
 
-      <section class="pilot">
+      <section class="pilot" id="hastings">
         <div class="wrap">
           <div>
-            <p class="status">Live pilot, February 2027</p>
+            <p class="status"><span data-until="2027-02-10">Coming up next: </span>5 to 9 February 2027</p>
             <h2>Hastings Fat Tuesday</h2>
           </div>
           <div>
-            <p>Hastings Fat Tuesday is the UK’s largest Mardi Gras celebration, a five-day music festival spread across the pubs, bars and streets of Hastings. In 2026 it put on more than 350 gigs. The 2027 festival, from 5 to 9 February, is the first to run on XIP Events.</p>
+            <p>Hastings Fat Tuesday is the UK’s largest Mardi Gras celebration, a five-day music festival spread across the pubs, bars and streets of Hastings. In 2026 it put on more than 350 gigs. In 2027, the festival will run on XIP Events for the first time.</p>
             <p>On Unplugged Saturday, acts play short sets at 30 venues in one afternoon. The programme, venue map, artist applications and QR codes are all set up in XIP Events. We’ll share the visitor results once it’s over.</p>
           </div>
           <ul class="facts">
-            <li><b>372</b>artist sets in the schedule</li>
-            <li><b>84</b>acts in the schedule</li>
+            <li><b>372</b>sets in the schedule</li>
+            <li><b>277</b>artists &amp; performers</li>
             <li><b>30</b>venues in one afternoon</li>
-            <li><b>315</b>artist applications held in one place</li>
+            <li><b>12</b>festival events</li>
           </ul>
         </div>
       </section>
@@ -284,5 +284,6 @@
     </main>
 
     <footer><span>© 2026 XIP Events, a trading name of Ziv Lazar Ltd</span><a href="https://xipevents.com/">xipevents.com</a></footer>
+    <script>document.querySelectorAll('[data-until]').forEach((item) => { if (Date.now() >= Date.parse(item.dataset.until)) item.remove(); });</script>
   </body>
 </html>

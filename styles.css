@@ -31,6 +31,17 @@ button, input, textarea { font: inherit; }
 .header-cta:hover, .button:hover { transform: translateY(-3px); }
 .header-cta span, .button span, .email-link span { display: inline-block; font-size: 18px; margin-left: 8px; }
 
+.next-festival { background: var(--pink); border-bottom: 1px solid var(--ink); }
+.next-festival a { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto; align-items: center; gap: 12px clamp(20px, 3vw, 44px); padding: 20px clamp(24px, 6vw, 96px); }
+.next-label { padding: 5px 12px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 700; }
+.next-name { font: 700 clamp(28px, 3vw, 42px)/1 'Bricolage Grotesque', Arial, sans-serif; letter-spacing: -.045em; }
+.next-detail { font-size: 16px; line-height: 1.45; }
+.next-detail b { display: block; }
+.next-more { font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.next-festival a:hover .next-more { text-decoration-thickness: 3px; }
+.next-festival a:focus-visible { outline: 3px solid var(--ink); outline-offset: -6px; }
+@media (max-width: 1100px) { .next-festival a { grid-template-columns: minmax(0, 1fr); justify-items: start; } }
+
 .hero { min-height: calc(100vh - 94px); padding-top: clamp(70px, 10vw, 140px); padding-bottom: 40px; display: flex; flex-direction: column; justify-content: space-between; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(340px, .9fr); align-items: start; gap: clamp(50px, 9vw, 160px); max-width: 1360px; width: 100%; margin: 0 auto; }
 .eyebrow { display: flex; align-items: center; gap: 11px; font-size: 10px; color: var(--muted); margin: 0 0 30px; }
